@@ -1322,5 +1322,19 @@
       ]
     },
     "modified_at": "2026-10-28T07:36:27.968Z"
+  },
+  {
+    "session_id": "IS_PATH_1797255878190",
+    "schema_code": "PATH",
+    "schema_name": "Path",
+    "schema_group": "Spatial Primitive",
+    "timestamp": "2026-12-14T13:44:44.118Z",
+    "author": {
+      "username": "anon_8a16nv",
+      "created_at": "2026-12-14T13:44:44.121Z"
+    },
+    "total_strokes": 3,
+    "total_points": 408,
+    "stroke_annotations": []
   }
 ]
