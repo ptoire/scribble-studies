@@ -1336,5 +1336,19 @@
     "total_strokes": 3,
     "total_points": 408,
     "stroke_annotations": []
+  },
+  {
+    "session_id": "IS_ITERATION_1797448405936",
+    "schema_code": "ITERATION",
+    "schema_name": "Iteration",
+    "schema_group": "Rhythm",
+    "timestamp": "2026-12-16T19:13:27.669Z",
+    "author": {
+      "username": "anon_n2lvf6",
+      "created_at": "2026-12-16T19:13:27.669Z"
+    },
+    "total_strokes": 17,
+    "total_points": 1423,
+    "stroke_annotations": []
   }
 ]
